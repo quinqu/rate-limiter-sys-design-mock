@@ -1,0 +1,9 @@
+- id: "1" 
+  rate_limit: 
+    unit: m
+    req_per_unit: 7
+
+- id: "2"
+  rate_limit: 
+    unit: m
+    req_per_unit: 3
